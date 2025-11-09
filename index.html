@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Transportes Ruiz — Transporte rápido y seguro</title>
+  <meta name="description" content="Transportes Ruiz: empresa de transporte de carga terrestre con sede en Naucalpan, Estado de México. Envíos dentro y fuera del estado a precios justos y competitivos.">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#ff6b35; --muted:#9aa7b2; --glass: rgba(255,255,255,0.04);
+      --max-w:1100px;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071024 0%, #07162b 60%);color:#e6eef6;line-height:1.5}
+    .container{max-width:var(--max-w);margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo img{height:50px;border-radius:8px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    nav a:hover{color:#fff}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:16px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    h1{font-size:clamp(26px,4vw,40px);margin:0 0 12px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:var(--accent);color:#071022;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none}
+    .mini-stats{display:flex;gap:12px;margin-top:16px}
+    .stat{background:var(--glass);padding:10px;border-radius:10px;text-align:center;width:110px}
+    .stat b{display:block;font-size:18px}
+    .quote{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}
+    .service{background:var(--card);padding:18px;border-radius:12px}
+    .service h3{margin:0 0 8px}
+    .service p{color:var(--muted);margin:0}
+    .pricing{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+    .price{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;width:240px}
+    .price h4{margin:0 0 10px}
+    form{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    label{display:block;font-size:13px;color:var(--muted);margin:10px 0 6px}
+    input,textarea,select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: #1a2435;
+      color: #fff;
+      appearance: none;
+    }
+    select option {
+      background: #1a2435;
+      color: #fff;
+    }
+    button{margin-top:12px;padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:#071022;font-weight:600}
+    footer{color:var(--muted);padding:22px 0;text-align:center;position:relative}
+    footer img{height:40px;opacity:0.2;position:absolute;right:24px;bottom:10px}
+
+    /* ✅ Botón flotante tipo mensaje */
+    .whatsapp-float {
+      position: fixed;
+      width: 58px;
+      height: 58px;
+      bottom: 25px;
+      right: 25px;
+      background-color: var(--accent);
+      color: #071022;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      z-index: 100;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      background-color: #ff7b4a;
+    }
+    .whatsapp-float svg {
+      width: 28px;
+      height: 28px;
+      fill: #071022;
+    }
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      nav{display:none}
+      footer img{position:static;display:block;margin:12px auto 0}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="Logo Transportes Ruiz">
+        <div>
+          <strong>Transportes Ruiz</strong><br><small style="color:var(--muted)">Transporte</small>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#tarifas">Tarifas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Soluciones de transporte a tu medida</h1>
+        <p class="lead">
+          Somos una empresa de transporte de carga terrestre con sede en Naucalpan, Estado de México. 
+          Ofrecemos embarques y entregas dentro y fuera del Estado de México. 
+          Estamos decididos a revolucionar la industria del transporte y ofrecerte soluciones a precios justos y competitivos.
+        </p>
+        <a class="cta" href="#contacto">Cotizar ahora</a>
+        <div class="mini-stats">
+          <div class="stat"><b>+3</b><small style="color:var(--muted)">Años</small></div>
+          <div class="stat"><b>300+</b><small style="color:var(--muted)">Envíos/mes</small></div>
+          <div class="stat"><b>24/7</b><small style="color:var(--muted)">Soporte</small></div>
+        </div>
+        <div style="margin-top:16px" class="quote">📦 <strong>Entrega segura</strong> — Transporte en caja seca con compromiso de puntualidad y seguridad.</div>
+      </div>
+      <aside>
+        <div class="hero-card">
+          <h3>Solicitud rápida</h3>
+          <form id="quickForm" onsubmit="return submitQuick(event)">
+            <label>Origen</label>
+            <input id="q-origen" placeholder="Ciudad o dirección" required>
+            <label>Destino</label>
+            <input id="q-destino" placeholder="Ciudad o dirección" required>
+
+            <label>¿Va entarimado?</label>
+            <select id="entarimado" onchange="toggleTarimas()">
+              <option value="">Selecciona</option>
+              <option value="Sí">Sí</option>
+              <option value="No">No</option>
+            </select>
+            <div id="tarimas-container" style="display:none">
+              <label>¿Cuántas tarimas?</label>
+              <select id="q-tarimas">
+                <option value="1 a 2">1 a 2</option>
+              </select>
+            </div>
+
+            <div id="bultos-container" style="display:none">
+              <label>Escribe la cantidad de bultos</label>
+              <input id="q-bultos" type="number" min="1" placeholder="Cantidad de bultos">
+            </div>
+
+            <label>¿Va emplayado?</label>
+            <select id="emplayado">
+              <option value="">Selecciona</option>
+              <option value="Sí">Sí</option>
+              <option value="No">No</option>
+            </select>
+
+            <label>¿Con cita?</label>
+            <select id="cita">
+              <option value="">Selecciona</option>
+              <option value="Sí">Sí</option>
+              <option value="No">No</option>
+            </select>
+
+            <label>¿Requiere maniobras?</label>
+            <select id="maniobras">
+              <option value="">Selecciona</option>
+              <option value="Sí">Sí</option>
+              <option value="No">No</option>
+            </select>
+
+            <button type="submit">Solicitar cotización</button>
+          </form>
+        </div>
+      </aside>
+    </section>
+
+    <section id="servicios">
+      <h2 style="margin-top:28px">Nuestros servicios</h2>
+      <div class="services">
+        <article class="service">
+          <h3>Fletes locales</h3>
+          <p>Traslados dentro del Estado de México y zonas cercanas con puntualidad y tarifas accesibles.</p>
+        </article>
+        <article class="service">
+          <h3>Fletes foráneos</h3>
+          <p>Envíos fuera del estado con cobertura nacional, tarifas competitivas y trato personalizado.</p>
+        </article>
+        <article class="service">
+          <h3>Entregas programadas</h3>
+          <p>Coordinamos entregas con cita y horarios definidos para facilitar tu logística.</p>
+        </article>
+        <article class="service">
+          <h3>Servicio exprés</h3>
+          <p>Transporte ágil y confiable para entregas urgentes dentro y fuera del Estado de México.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tarifas">
+      <h2>Tarifas orientativas</h2>
+      <div class="pricing">
+        <div class="price"><h4>Envío local</h4><div style="font-size:20px;font-weight:700">$350 MXN</div></div>
+        <div class="price"><h4>Flete estatal</h4><div style="font-size:20px;font-weight:700">$950 MXN</div></div>
+      </div>
+      <p style="color:var(--muted);font-size:14px">* Tarifas orientativas. Solicita cotización exacta usando el formulario o por WhatsApp.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+	<h2>Agenda tu entrega, mejor costo</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start">
+        <div>
+          <form id="contactForm" onsubmit="return submitContact(event)">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" required placeholder="Tu nombre">
+            <label for="empresa">Empresa (opcional)</label>
+            <input id="empresa" placeholder="Empresa">
+            <label for="email">Email</label>
+            <input id="email" type="email" required placeholder="correo@dominio.com">
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" placeholder="+52 1 55...">
+            <label for="mensaje">Mensaje / Detalles</label>
+            <textarea id="mensaje" rows="5" placeholder="Peso, dimensiones, origen y destino" required></textarea>
+            <button type="submit">Enviar solicitud</button>
+          </form>
+          <div id="formResult" style="margin-top:10px;color:var(--muted)"></div>
+          <a href="https://wa.me/525587101770?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20de%20transporte" target="_blank" style="display:inline-block;margin-top:16px;background:var(--accent);color:#071022;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600">💬 Contactar por WhatsApp</a>
+        </div>
+        <aside>
+          <div style="background:var(--card);padding:12px;border-radius:10px">
+            <h4>Oficina principal</h4>
+            <p style="color:var(--muted);margin:6px 0">Orquídea 8, Minas Palacio, Naucalpan de Juárez, Estado de México, 53696</p>
+            <p style="color:var(--muted);margin:6px 0">Tel: +52 55 8710 1770</p>
+            <iframe src="https://www.google.com/maps?q=Orquidea+8+Minas+Palacio+Naucalpan+de+Juarez+53696&output=embed" style="width:100%;height:200px;border:0;border-radius:8px"></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Transportes Ruiz. Todos los derechos reservados.</p>
+      <img src="logo.png" alt="Logo Transportes Ruiz">
+    </footer>
+  </div>
+
+  <!-- ✅ Botón flotante tipo mensaje -->
+  <a href="https://wa.me/525587101770?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20de%20transporte" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+  </a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function toggleTarimas() {
+    const entarimado = document.getElementById('entarimado').value;
+    document.getElementById('tarimas-container').style.display = entarimado === "Sí" ? "block" : "none";
+    document.getElementById('bultos-container').style.display = entarimado === "No" ? "block" : "none";
+  }
+
+  function submitQuick(e) {
+    e.preventDefault();
+    const origen = encodeURIComponent(document.getElementById('q-origen').value);
+    const destino = encodeURIComponent(document.getElementById('q-destino').value);
+    const entarimado = document.getElementById('entarimado').value;
+    const tarimas = document.getElementById('q-tarimas')?.value || "";
+    const bultos = document.getElementById('q-bultos')?.value || "";
+    const emplayado = document.getElementById('emplayado').value;
+    const cita = document.getElementById('cita').value;
+    const maniobras = document.getElementById('maniobras').value;
+
+    const mensaje = `Hola, quiero una cotización rápida:%0A%0A📍 Origen: ${origen}%0A🏁 Destino: ${destino}%0A🪵 Entarimado: ${entarimado}%0A${tarimas ? 'Tarimas: ' + tarimas + '%0A' : ''}${bultos ? 'Bultos: ' + bultos + '%0A' : ''}🎁 Emplayado: ${emplayado}%0A📅 Con cita: ${cita}%0A💪 Maniobras: ${maniobras}`;
+    const url = `https://wa.me/525587101770?text=${mensaje}`;
+    window.open(url, '_blank');
+  }
+
+  function submitContact(e) {
+    e.preventDefault();
+    const nombre = encodeURIComponent(document.getElementById('nombre').value);
+    const empresa = encodeURIComponent(document.getElementById('empresa').value);
+    const email = encodeURIComponent(document.getElementById('email').value);
+    const telefono = encodeURIComponent(document.getElementById('telefono').value);
+    const mensaje = encodeURIComponent(document.getElementById('mensaje').value);
+    const texto = `Nueva solicitud de contacto:%0A%0A👤 Nombre: ${nombre}%0A🏢 Empresa: ${empresa}%0A📧 Email: ${email}%0A📱 Teléfono: ${telefono}%0A📝 Mensaje: ${mensaje}`;
+    const url = `https://wa.me/525587101770?text=${texto}`;
+    window.open(url, '_blank');
+  }
+</script>
+</body>
+</html>
